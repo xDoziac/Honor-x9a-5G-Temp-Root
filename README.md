@@ -5,9 +5,8 @@ Temporary root with working KernelSU modules for the **HONOR X9a 5G (RMO-NX1)** 
 - **Device:** HONOR X9a 5G (RMO-NX1)
 - **Build:** MagicOS 7.1.0.337(C185E7R2P4), fingerprint `HONOR/RMO-NX1/HNRMO-Q:13/HONORRMO-N21/7.1.0.337C185E7R2P4:user/release-keys`
 - **Kernel:** `5.4.274-qgki-g6bced53b6b8b`
-- **Root manager:** the upstream [KernelSU](https://github.com/tiann/KernelSU) manager, 3.3.1
-- **App:** X9a Temp Root (`com.rmonx1.temproot`) — a fork of LSPrivilege with its own package name,
-  label and release signing key, so it does not install as or pass for upstream LSPrivilege.
+- **Root manager:** the upstream [KernelSU](https://github.com/tiann/KernelSU/releases/tag/v3.3.1) manager, 3.3.1 (other versions may not work!)
+- **App:** X9a Temp Root (`com.rmonx1.temproot`) — a fork of LSPrivilege with its package name, so it does not install as or pass for upstream LSPrivilege.
 
 The app checks the fingerprint and the kernel and stops on anything else.
 
