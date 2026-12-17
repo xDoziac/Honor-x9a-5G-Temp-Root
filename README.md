@@ -40,7 +40,7 @@ The chain uses **CVE-2026-43499 (GhostLock)**, public since July 2026 ([NVD](htt
 - **Refused by design:** `ksud install`, boot patching, soft reboot, policy changes. KernelSU is not installed on the device.
 - Nothing here supports another device or build.
 
-For your own device only. The bug is public and patched upstream; check whether a firmware update for your device already contains the fix before relying on any of this.
+For your own device only. The bug is public and patched upstream.
 
 ## Repository
 
