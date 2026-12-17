@@ -1,0 +1,5 @@
+# Modified 2026-12 for the HONOR X9a 5G (RMO-NX1) temp-root chain; this is not upstream LSPrivilege.
+# Auto detect text files and perform LF normalization
+* text=auto
+# Device chain assets are staged byte for byte and pinned by hash: their bytes are never touched.
+app/src/main/assets/chain/** -text

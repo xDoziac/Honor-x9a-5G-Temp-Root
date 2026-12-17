@@ -1,0 +1,38 @@
+# Honor X9a 5G (RMO-NX1) temp root - APK checksums
+# Build of 2026-12-17 (build d): the standalone chain with KernelSU module support.
+# Build d rebuilds libextract.so with the builder's home/workspace paths remapped out, so no
+# APK entry carries a build-machine username or directory (the earlier build c leaked them).
+# Verify from this directory:  sha256sum -c SHA256SUMS.txt
+#
+# Both APKs: package org.lsposed.lsprivilege, versionCode 607, versionName 1.2,
+# targetSdk 37, arm64-v8a only. Signed with a debug key (CN=Android Debug; no release keystore
+# configured); either installs over the other. The release APK is the one to use.
+#
+# Scope: HONOR X9a 5G (RMO-NX1), MagicOS 7.1.0.337(C185E7R2P4),
+# kernel 5.4.274-qgki-g6bced53b6b8b, KernelSU manager 3.3.1. Nothing else.
+# Temporary root for one boot; a full reboot clears it. One exploit fire per boot.
+
+724cdf3487f10d5e03a10c7fbfd08d574f354f6cd6b4242caa8f1a373d40632d  LSPrivilege-rmo-nx1-v1.2(607)-arm64-v8a-release.apk
+6aa0b3d91cfe81306b0f22cfa14d0435c61fada6edbae622f9bb813446e119d0  LSPrivilege-rmo-nx1-v1.2(607)-arm64-v8a-debug.apk
+
+# sizes: release 3389254 bytes, debug 24137973 bytes.
+#
+# The thirteen chain assets inside each APK, at assets/chain/RMO-NX1_5.4.274-qgki/,
+# identical in both and checked by chain.sh at run time (sha256):
+#   chain.sh             e0c9c5e70e7856faaee0684a6ba3b1bb7e87136eb775e492f4ee041306fbe647
+#   gl_ctrl2_armed       4bd3dec67ffdb17edb19d78dec283271fc312059cf52a7cf9add9427b2715cd4
+#   df_connect12         3e06dd2671686e56ef4a0c175ed3ac61a31656ccadfcc8360d1cc6dfeb816f45
+#   df_file12            3051b2d8db825ab18c8810b02864cc15f8599b34fe1bc8a6ffad522334a66e3d
+#   df_patch             39da0987ccad0b1e9a5ad0272f68f2a0a74760f04e310d6d2dd67a64621a54e9
+#   patch12.jar          de606727d51d5e29b737f2a74167f682b38f51941c59fecb84278505e412d68c
+#   tr_shell_full.bin    def4d41b34c6b031ab242cbc17dcff4660618695f05c4695caaeecf529bfdcfb
+#   policy_rt.bin        12d1d32c24c5f57abf45e77f4cd927481fd04cfb70892d2df16c51b0e4766b4a
+#   rmo_su               b3c191a556e607804a54abc3b384439db8d045a4aeb7dd849c0218e3e0c65872
+#   libkshim.so          23ffab332785b2af0959204ce69d2df67296e700ba78e5c33ae2571318a2de8b
+#   libkernelsu-ksu.so   bd53210ea7f563e92f62832990c23bc1459067a1eee7c1864de5f8b8b658f2cb
+#   ksu_install.sh       5175f8836c5e8b91b2e95e4471a5a8b68c769515b26bce262b06cf6acc7bd768
+#   rmo_mod.sh           92c04527f53032120dbfa771a9f8a39e77315888faeecd24180b3bd70b0b9334
+#
+# policy_rt.bin is the stock SELinux policy binary of the firmware build above (a dump of
+# the phone's own policy, needed for the SID-preserving reload); the other twelve are built
+# from chain-source/.
