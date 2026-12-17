@@ -13,7 +13,7 @@ plugins {
 // Keep this module's output under the repository-root build/ directory.
 layout.buildDirectory.set(rootProject.layout.buildDirectory.dir("app"))
 
-val appName = "LSPrivilege"
+val appName = "X9aTempRoot"
 val appVersionName = "1.2"
 
 val gitVersionCode = runCatching {
@@ -64,7 +64,7 @@ android {
         }
     }
     defaultConfig {
-        applicationId = "org.lsposed.lsprivilege"
+        applicationId = "com.rmonx1.temproot"
         minSdk = 31
         targetSdk = 37
         versionCode = gitVersionCode

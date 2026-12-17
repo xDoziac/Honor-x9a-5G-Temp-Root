@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Modified 2026-12 for the HONOR X9a 5G (RMO-NX1) temp-root chain; this is not upstream LSPrivilege. -->
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">LSPrivilege</string>
+    <string name="app_name">X9a Temp Root</string>
     <string name="action_run">Run</string>
     <string name="action_running">Running…</string>
     <string name="advanced_settings">Advanced options</string>

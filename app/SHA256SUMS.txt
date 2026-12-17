@@ -1,21 +1,23 @@
-# Honor X9a 5G (RMO-NX1) temp root - APK checksums
-# Build of 2026-12-17 (build d): the standalone chain with KernelSU module support.
-# Build d rebuilds libextract.so with the builder's home/workspace paths remapped out, so no
-# APK entry carries a build-machine username or directory (the earlier build c leaked them).
+# X9a Temp Root - HONOR X9a 5G (RMO-NX1) - APK checksums
+# Build of 2026-12-17 (build e): own identity + a real release signing key.
+#   applicationId com.rmonx1.temproot, label "X9a Temp Root" (a fork of LSPosed LSPrivilege;
+#   the Kotlin namespace stays org.lsposed.lsprivilege, but the installed package is its own).
+#   Signed with the project release key: CN=X9a Temp Root Release, OU=Research, O=X9a Temp Root
+#   (RSA 4096, SHA384withRSA). Both APKs use it. The signing keystore is NOT in this repository.
+#   libextract.so is built with the builder's home/workspace paths remapped out, so no APK entry
+#   carries a build-machine username or directory.
 # Verify from this directory:  sha256sum -c SHA256SUMS.txt
 #
-# Both APKs: package org.lsposed.lsprivilege, versionCode 607, versionName 1.2,
-# targetSdk 37, arm64-v8a only. Signed with a debug key (CN=Android Debug; no release keystore
-# configured); either installs over the other. The release APK is the one to use.
+# Both APKs: versionCode 607, versionName 1.2, targetSdk 37, arm64-v8a only.
 #
 # Scope: HONOR X9a 5G (RMO-NX1), MagicOS 7.1.0.337(C185E7R2P4),
 # kernel 5.4.274-qgki-g6bced53b6b8b, KernelSU manager 3.3.1. Nothing else.
 # Temporary root for one boot; a full reboot clears it. One exploit fire per boot.
 
-724cdf3487f10d5e03a10c7fbfd08d574f354f6cd6b4242caa8f1a373d40632d  LSPrivilege-rmo-nx1-v1.2(607)-arm64-v8a-release.apk
-6aa0b3d91cfe81306b0f22cfa14d0435c61fada6edbae622f9bb813446e119d0  LSPrivilege-rmo-nx1-v1.2(607)-arm64-v8a-debug.apk
+4ba5e17ba480d5b9ded2eaa43d2d514a6b546ddf65d4459353e904e9d184f192  X9aTempRoot-v1.2(607)-arm64-v8a-release.apk
+7d8592f02a7ea1ac5b2cc53e3cbc037547efdd13c63b758fc836fbcd21ae9f76  X9aTempRoot-v1.2(607)-arm64-v8a-debug.apk
 
-# sizes: release 3389254 bytes, debug 24137973 bytes.
+# sizes: release 3393374 bytes, debug 22732523 bytes.
 #
 # The thirteen chain assets inside each APK, at assets/chain/RMO-NX1_5.4.274-qgki/,
 # identical in both and checked by chain.sh at run time (sha256):

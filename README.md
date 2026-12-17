@@ -6,6 +6,8 @@ Temporary root with working KernelSU modules for the **HONOR X9a 5G (RMO-NX1)** 
 - **Build:** MagicOS 7.1.0.337(C185E7R2P4), fingerprint `HONOR/RMO-NX1/HNRMO-Q:13/HONORRMO-N21/7.1.0.337C185E7R2P4:user/release-keys`
 - **Kernel:** `5.4.274-qgki-g6bced53b6b8b`
 - **Root manager:** the upstream [KernelSU](https://github.com/tiann/KernelSU) manager, 3.3.1
+- **App:** X9a Temp Root (`com.rmonx1.temproot`) — a fork of LSPrivilege with its own package name,
+  label and release signing key, so it does not install as or pass for upstream LSPrivilege.
 
 The app checks the fingerprint and the kernel and stops on anything else.
 
@@ -51,7 +53,7 @@ For your own device only. The bug is public and patched upstream; check whether 
 
 ## Build from source
 
-**The app:** JDK 21, the Android SDK with platform 37.2, NDK r27c, Rust and a POSIX `make` (upstream's readme has the details). In `source/`: `./gradlew assembleRelease`. The release APK is signed with the debug key unless `local.properties` sets `KEYSTORE_PATH`, `KEYSTORE_PASS`, `KEY_ALIAS` and `KEY_PASSWORD`.
+**The app:** JDK 21, the Android SDK with platform 37.2, NDK r27c, Rust and a POSIX `make` (upstream's readme has the details). In `source/`: `./gradlew assembleRelease`. The shipped APKs are signed with the project's release key, which is **not** in this repository. Building from source signs with your own keystore if `local.properties` sets `KEYSTORE_PATH`, `KEYSTORE_PASS`, `KEY_ALIAS` and `KEY_PASSWORD`, otherwise with the debug key. The Kotlin namespace stays `org.lsposed.lsprivilege`; only the installed `applicationId` and the label are this fork's own.
 
 **The chain:** see [chain-source/README.md](chain-source/README.md). The chain checks the SHA-256 of its own files, so a rebuilt file has to be put into `chain.sh` (and the APK rebuilt) with it.
 
